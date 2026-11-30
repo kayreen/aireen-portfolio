@@ -26,9 +26,9 @@ const projects = [
 
         filters: ["health", "ecommerce"],
 
-        desktop: "assets/images/funnel1-desktop.png",
+        desktop: "assets/images/funnel1-desktop.PNG",
 
-        mobile: "assets/images/funnel1-mobile.png",
+        mobile: "assets/images/funnel1-mobile.PNG",
 
         description:
             "A responsive Dutch e-commerce sales funnel featuring product imagery, structured content, clear offer presentation, and mobile-friendly layouts.",
@@ -59,9 +59,9 @@ const projects = [
 
         filters: ["ecommerce", "coding"],
 
-        desktop: "assets/images/funnel2-desktop.png",
+        desktop: "assets/images/funnel2-desktop.PNG",
 
-        mobile: "assets/images/funnel2-mobile.png",
+        mobile: "assets/images/funnel2-mobile.PNG",
 
         description:
             "A fully custom-coded e-commerce sales funnel built within Funnelish, tailored to the Finnish market with responsive layouts and interactive product sections.",
@@ -92,9 +92,9 @@ const projects = [
 
         filters: ["beauty", "ecommerce"],
 
-        desktop: "assets/images/funnel3-desktop.png",
+        desktop: "assets/images/funnel3-desktop.PNG",
 
-        mobile: "assets/images/funnel3-mobile.png",
+        mobile: "assets/images/funnel3-mobile.PNG",
 
         description:
             "A responsive Polish e-commerce sales funnel built using Funnelish's visual builder, featuring engaging product visuals, structured content, and strategically placed call-to-action buttons.",
